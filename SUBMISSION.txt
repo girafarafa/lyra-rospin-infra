@@ -1,0 +1,23 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    Lyra
+Team code:    lyra
+Members:
+  - Hutanu Anastasia
+  - Karshti Adela
+  - Hora David
+  - Haragus AndreeaAdded the brasov-forest study region and generated its NDVI sample data.
+
+Apps repository:   https://github.com/girafarafa/lyra-rospin-apps
+Infra repository:  https://github.com/girafarafa/lyra-rospin-infra
+
+Live frontend:     https://rospin-ui-lyra-dev-6017.blackpond-55cef022.germanywestcentral.azurecontainerapps.io
+Live backend:      https://rospin-api-lyra-dev-6017.blackpond-55cef022.germanywestcentral.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/girafarafa/lyra-rospin-infra/actions/runs/47186624200
+  backend:    https://github.com/girafarafa/lyra-rospin-apps/actions/runs/47205163883
+  frontend:   https://github.com/girafarafa/lyra-rospin-apps/actions/runs/47186053062
+
+What did your AI agent change? (one sentence)
+  Added the brasov-forest study region and generated its NDVI sample data.
